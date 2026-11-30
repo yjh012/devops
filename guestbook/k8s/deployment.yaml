@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: guestbook
-        image: ghcr.io/yjh012/guestbook:project-v2
+        image: ghcr.io/yjh012/guestbook:2be0de1
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 5000
