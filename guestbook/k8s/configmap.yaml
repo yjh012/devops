@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: guestbook-config
+data:
+  APP_TITLE: "yjh012의 방명록"
+  THEME_COLOR: "#2563eb"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
